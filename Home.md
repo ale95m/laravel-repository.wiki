@@ -1,0 +1,1 @@
+This project aims to simplify and streamline the API creation process with Laravel. On this site you can obtain information about the operation and use of the package since the documentation is not yet available
